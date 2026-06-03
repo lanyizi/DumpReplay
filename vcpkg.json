@@ -1,0 +1,11 @@
+{
+  "name": "ra3-dump-analyzer",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "nlohmann-json",
+    "wil",
+    "tinyxml2",
+    "directxtex"
+  ],
+  "builtin-baseline": "e5828393182910055103b40a1a60a467b5bed8e6"
+}
